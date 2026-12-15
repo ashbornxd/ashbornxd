@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
+  <img src="banner.jpg" alt="Pixel art sky banner" width="100%" />
 
-<!--
-**ashbornxd/ashbornxd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>Hey, I'm Kunal.</h1>
+  <p>Developer & Independent Builder</p>
+  <p>I build software, experiment with AI, and explore game development.</p>
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About
+
+- Interested in software engineering and AI.
+- Building for Android and the web.
+- Exploring game development and digital art.
+
+### Tech Stack
+
+- **Languages:** Kotlin, TypeScript, JavaScript, Python
+- **Web & Backend:** React, Node.js
+
+### 2D Game Development
+
+- Godot
+- GDScript
+
+### Tools & Platforms
+
+- Git
+- GitHub
+- Linux
+- Android Studio
